@@ -16,6 +16,7 @@
     "pg": "^8.21.0"
   },
   "devDependencies": {
-    "concurrently": "^10.0.3"
+    "concurrently": "^10.0.3",
+    "gh-pages": "^6.3.0"
   }
 }
