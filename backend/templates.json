@@ -1,0 +1,83 @@
+[
+  {
+    "id": 1781197639636,
+    "name": "Kashmir Luxury",
+    "customer": "Demo",
+    "destination": "Kashmir",
+    "amount": 50000
+  },
+  {
+    "id": 1781198236179,
+    "name": "Kashmir Luxury",
+    "customer": "Demo",
+    "destination": "Kashmir",
+    "amount": 50000
+  },
+  {
+    "id": 1781585023714,
+    "name": "Hyderabad Family Package",
+    "customer": "Pavan",
+    "destination": "Hyderabad",
+    "amount": 5000
+  },
+  {
+    "id": 1781585289271,
+    "name": "Hyderabad Family Package",
+    "customer": "Pavan",
+    "destination": "Hyderabad",
+    "amount": 5000
+  },
+  {
+    "id": 1781585660352,
+    "name": "Hyderabad Family Package",
+    "customer": "Pavan",
+    "destination": "Hyderabad",
+    "amount": 5000
+  },
+  {
+    "id": 1782111240216,
+    "name": "Srikanth Goa Preset",
+    "customer": "Srikanth Test",
+    "destination": "Hyderabad to Goa",
+    "from_city": "Hyderabad",
+    "to_city": "Goa",
+    "distance": 650,
+    "amount": 25000
+  },
+  {
+    "id": 1782221839037,
+    "name": "d",
+    "customer": "d",
+    "destination": "CSIA Airport, Mumbai to Varanasi Ghats, Uttar Pradesh",
+    "from_city": "CSIA Airport, Mumbai",
+    "to_city": "Varanasi Ghats, Uttar Pradesh",
+    "distance": 800,
+    "tolls_count": 10,
+    "toll_charges": 1500,
+    "amount": 60000
+  },
+  {
+    "id": 1782282883322,
+    "name": "Test Template",
+    "customer": "John Doe",
+    "destination": "Charminar, Hyderabad to Panaji, Goa",
+    "from_city": "Charminar, Hyderabad",
+    "to_city": "Panaji, Goa",
+    "distance": 675,
+    "tolls_count": 10,
+    "toll_charges": 800,
+    "amount": 75000
+  },
+  {
+    "id": 1782380767902,
+    "name": "mn",
+    "customer": "m",
+    "destination": "Gachibowli, Hyderabad to Kochi Airport",
+    "from_city": "Gachibowli, Hyderabad",
+    "to_city": "Kochi Airport",
+    "distance": 1034,
+    "tolls_count": 15,
+    "toll_charges": 1650,
+    "amount": 90000
+  }
+]

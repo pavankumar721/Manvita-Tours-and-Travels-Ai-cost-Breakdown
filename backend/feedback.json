@@ -1,0 +1,86 @@
+[
+  {
+    "id": 1782203456041,
+    "generation_id": 41,
+    "rating": 2,
+    "comment": "",
+    "timestamp": "2026-06-23T08:30:56.041Z"
+  },
+  {
+    "id": 1782203851082,
+    "generation_id": 42,
+    "rating": 4,
+    "comment": "",
+    "timestamp": "2026-06-23T08:37:31.082Z"
+  },
+  {
+    "id": 1782207607398,
+    "generation_id": 51,
+    "rating": 1,
+    "comment": "",
+    "timestamp": "2026-06-23T09:40:07.398Z"
+  },
+  {
+    "id": 1782380604813,
+    "generation_id": 67,
+    "rating": 1,
+    "comment": "",
+    "timestamp": "2026-06-25T09:43:24.813Z"
+  },
+  {
+    "id": 1782380610705,
+    "generation_id": 67,
+    "rating": 1,
+    "comment": ".",
+    "timestamp": "2026-06-25T09:43:30.705Z"
+  },
+  {
+    "id": 1782380776136,
+    "generation_id": 68,
+    "rating": 3,
+    "comment": "",
+    "timestamp": "2026-06-25T09:46:16.136Z"
+  },
+  {
+    "id": 1782381189238,
+    "generation_id": 69,
+    "rating": 3,
+    "comment": "",
+    "timestamp": "2026-06-25T09:53:09.238Z"
+  },
+  {
+    "id": 1782381791798,
+    "generation_id": 70,
+    "rating": 4,
+    "comment": "..",
+    "timestamp": "2026-06-25T10:03:11.798Z"
+  },
+  {
+    "id": 1782462580054,
+    "generation_id": 71,
+    "rating": 2,
+    "comment": ".",
+    "timestamp": "2026-06-26T08:29:40.054Z"
+  },
+  {
+    "id": 1782463623968,
+    "generation_id": 73,
+    "rating": 1,
+    "comment": ".",
+    "timestamp": "2026-06-26T08:47:03.968Z"
+  },
+  {
+    "id": 1782466056910,
+    "generation_id": 76,
+    "rating": 1,
+    "comment": ".",
+    "timestamp": "2026-06-26T09:27:36.910Z"
+  },
+  {
+    "id": 1782468319271,
+    "generation_id": 78,
+    "rating": 2,
+    "comment": ".",
+    "timestamp": "2026-06-26T10:05:19.271Z"
+  }
+]

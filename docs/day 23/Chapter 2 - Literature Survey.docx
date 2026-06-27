@@ -1,0 +1,61 @@
+2.1 Introduction
+
+The travel industry has increasingly adopted Artificial Intelligence technologies to improve customer 
+experience and automate business operations. Modern AI systems can generate human-like responses,
+assist customers, and provide personalized recommendations. This project utilizes AI technology to 
+automatically generate travel package cost narrations, reducing manual effort and improving communication 
+efficiency.
+
+2.2 Artificial Intelligence in Travel Industry
+
+Artificial Intelligence is widely used in the travel industry for customer support, travel recommendations,
+itinerary planning, and automated communication. AI helps organizations provide personalized services and 
+respond to customer queries quickly. Travel agencies are increasingly using AI-powered tools to enhance 
+customer engagement and operational efficiency.
+
+2.3 Natural Language Processing (NLP)
+
+Natural Language Processing (NLP) is a branch of Artificial Intelligence that enables computers to understand
+and generate human language. NLP techniques are used in chatbots, virtual assistants, and content generation 
+systems. In this project, NLP helps generate professional and customer-friendly travel package explanations.
+
+
+2.4 Large Language Models (LLMs)
+
+Large Language Models are advanced AI models trained on massive datasets. These models can understand context,
+generate natural language, and assist in various text generation tasks. The project uses an AI model through 
+OpenRouter to generate personalized travel package narrations based on customer details and package costs.
+
+2.5 Cloud Databases
+
+Cloud databases provide scalable and reliable data storage solutions. PostgreSQL is one of the most widely
+used relational database management systems. Supabase provides cloud-hosted PostgreSQL services that 
+simplify database management and integration. In this project, Supabase is used to store travel history,
+feedback, and templates.
+
+2.6 Existing Systems
+
+Existing travel management systems primarily focus on booking and reservation services. Many systems provide
+package details but require manual explanation of package costs. Customer support teams often spend significant
+time explaining package inclusions and pricing structures to customers.
+
+2.7 Limitations of Existing Systems
+
+Existing systems have several limitations. They often rely on manual communication, resulting in inconsistent 
+explanations and increased workload for travel consultants. Traditional systems generally lack personalized 
+narration capabilities and automated cost explanation features.
+
+2.8 Proposed System Advantages
+
+The proposed AI Trip Cost Breakdown Narrator provides automated and personalized travel package explanations.
+It reduces manual effort, ensures consistent communication, generates responses quickly, and maintains travel
+records in a centralized database. The system improves customer understanding of travel package costs and 
+enhances service quality.
+
+2.9 Conclusion
+
+This chapter reviewed existing technologies related to Artificial Intelligence, Natural Language Processing, 
+cloud databases, and travel management systems. The analysis highlights the need for an automated solution 
+capable of generating personalized travel package narrations. The proposed system addresses these challenges
+through AI-powered automation.
+

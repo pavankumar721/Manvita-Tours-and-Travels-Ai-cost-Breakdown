@@ -1,0 +1,12 @@
+6.1 Conclusion
+
+The AI Trip Cost Breakdown Narrator successfully automates the process of generating professional travel package explanations.
+The system integrates OpenRouter AI, Node.js, Express.js, Render deployment, and Supabase PostgreSQL to provide accurate and 
+personalized narrations. The application reduces manual effort, improves communication quality, and maintains historical 
+records for future analysis.
+
+6.2 Future Work
+
+analytics dashboards, travel recommendation systems, sentiment analysis of customer feedback, mobile application support, 
+and AI-powered itinerary planning. These features can further improve customer experience and expand the capabilities of 
+the system.
